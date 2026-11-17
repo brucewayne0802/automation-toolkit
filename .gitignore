@@ -1,0 +1,30 @@
+# ==========================================
+# KIEN IT AUTOMATION TOOLKIT
+# Git Ignore
+# ==========================================
+
+# Runtime logs
+logs/*
+!logs/.gitkeep
+
+# Generated diagnostic reports
+reports/*
+!reports/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# PowerShell history and temporary files
+ConsoleHost_history.txt
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
