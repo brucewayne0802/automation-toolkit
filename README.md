@@ -1,8 +1,8 @@
-﻿# Kien IT Automation Toolkit
+﻿# Automation Toolkit
 
 **A PowerShell-based network diagnostics toolkit for Windows IT Support and Helpdesk workflows.**
 
-Kien IT Automation Toolkit collects essential network information, runs connectivity checks, records diagnostic events, and exports results to CSV and HTML reports. It is designed as a practical IT Support portfolio project with a modular structure and Pester tests.
+Automation Toolkit collects essential network information, runs connectivity checks, records diagnostic events, and exports results to CSV and HTML reports. It is designed as a practical IT Support portfolio project with a modular structure and Pester tests.
 
 > Version: **1.0.0**  
 > Platform: **Windows**  
@@ -12,7 +12,7 @@ Kien IT Automation Toolkit collects essential network information, runs connecti
 
 ### Main menu
 
-![Kien IT Automation Toolkit main menu](docs/images/main-menu.png)
+![Automation Toolkit main menu](docs/images/main-menu.png)
 
 ### HTML diagnostic report
 
